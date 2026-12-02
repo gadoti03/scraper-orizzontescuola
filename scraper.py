@@ -1,3 +1,4 @@
+import os
 import time
 import json
 import re
@@ -9,7 +10,7 @@ from webdriver_manager.chrome import ChromeDriverManager
 from bs4 import BeautifulSoup
 
 # La tua API Key di ScraperAPI
-api_key = 'f94e7c79d10a6cdefd9a385bcf0fa402'
+api_key = os.environ.get('SCRAPER_API_KEY')
 
 # URL del sito che desideri fare scraping
 target_url = 'https://www.orizzontescuola.it/'
